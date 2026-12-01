@@ -200,13 +200,13 @@ Parked solution từ directive: *AI tạo biên bản và danh sách việc tự
 ### Phạm Việt Hưng — 2A202603370
 
 1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**  
-   [Điền sau buổi phỏng vấn.]
+   Câu hỏi “Lần gần nhất nhóm bị quên, ghi sai hoặc không rõ ai phụ trách một việc sau cuộc họp là khi nào?” đã giúp interviewee kể một sự cố cụ thể: một đầu việc không ghi rõ người phụ trách, khiến mọi người nghĩ người khác sẽ làm. Nhóm phải lục lại tin nhắn và hỏi những người tham gia để xác nhận.
 
 2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**  
-   [Điền một lỗi cụ thể, ví dụ: đã hỏi quá chung, ngắt lời hoặc chưa đào sâu hậu quả.]
+   Mình cần hỏi sâu hơn về thời gian và tần suất của sự cố. Mình đã xác định được workaround và hậu quả, nhưng chưa hỏi cụ thể nhóm mất bao lâu để tổng hợp/xác minh, sự cố xảy ra bao nhiêu lần và interviewee có trực tiếp chịu trách nhiệm ghi biên bản hay theo dõi deadline không.
 
 3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**  
-   [Điền câu hỏi đã sửa/thêm/bỏ và lý do dựa trên tín hiệu từ interview.]
+   Nhóm bổ sung các câu hỏi về: lần gần nhất phải lục lại chat hoặc hỏi người tham dự để xác nhận người phụ trách và deadline; thời gian tổng hợp và xác minh; cách thành viên đọc và xác nhận biên bản; và người chịu trách nhiệm khi thông tin bị thiếu. Các câu hỏi này được thêm vì interview cho thấy pain không chỉ nằm ở việc ghi biên bản, mà còn ở việc xác nhận trách nhiệm và đảm bảo mọi người thực hiện đúng việc được giao.
 
 ## 5. AI Support Log
 
