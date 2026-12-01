@@ -1,7 +1,7 @@
 # Interview Transcript — Phạm Việt Hưng (2A202603370)
 
 - **Người phỏng vấn (Interviewer):** Phạm Việt Hưng — 2A202603370
-- **Người được phỏng vấn (Interviewee):** Võ Quang Hiếu — học viên chương trình AI20K
+- **Người được phỏng vấn (Interviewee):** Bùi Quang Hiếu — học viên chương trình AI20K
 - **Thời gian:** 12h ngày 01/12/2026
 - **Hình thức:** Phỏng vấn trực tiếp
 - **Consent ghi âm:** Có — người được phỏng vấn đồng ý cho ghi âm và chia sẻ bản ghi với giảng viên/TA
