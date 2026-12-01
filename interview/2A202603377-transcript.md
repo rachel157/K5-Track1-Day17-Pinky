@@ -1,4 +1,4 @@
-# Bản Ghi Chép Cuộc Phỏng Vấn (Transcript)
+# Bản Ghi Chép Cuộc Phỏng Vấn (Transcript): Chu Mai Hồng - 2A202603377
 
 ## 1. Thông Tin Chung
 
