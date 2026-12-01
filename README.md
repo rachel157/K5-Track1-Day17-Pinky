@@ -145,7 +145,43 @@ Parked solution từ directive: *AI tạo biên bản và danh sách việc tự
 - Điều cần kiểm chứng trước: nhóm có thực sự gặp pain ở khâu ghi nhận và theo dõi đầu việc sau cuộc họp, hay vấn đề chính nằm ở việc thành viên không đọc/xác nhận/hoàn thành.
 - Gate check: có đủ chuỗi Solution → Change → Actor → Situation & Job → Pain → Evidence; có hai pain hypothesis cạnh tranh (A/B); đã nêu rõ điều kiện khiến giả thuyết có thể bị bác bỏ.
 
-## 3. Conversation Guide phiên bản cuối (đã sửa sau phỏng vấn)
+## 3. Insight Summary — tổng hợp nhóm
+
+### Bảng gom insight
+
+| Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn) | Nhóm hiểu điều đó nghĩa là gì | Với giả thuyết nhóm |
+|---|---|---|---|
+| **Phạm Việt Hưng — 2A202603370** | “Có lần một đầu việc không được ghi rõ người phụ trách nên các thành viên đều nghĩ người khác sẽ làm.” Nhóm phải lục lại tin nhắn và hỏi người tham gia để xác nhận. | Việc ghi thiếu owner khiến nhóm mất thêm thời gian xác minh và làm công việc bị chậm. | **Ủng hộ một phần** |
+| **Chu Mai Hồng — 2A202603377** | “Có những cuộc họp dài diễn ra khoảng 1 đến 2 tiếng thì việc xem lại nó rất mất thời gian. Có khi mình không tìm được đúng trọng điểm hoặc là bị tìm bị thiếu.” | Recording dài là workaround tốn thời gian và khó truy xuất. Pain có thể nằm ở khâu tìm lại thông tin, không chỉ tạo biên bản. | **Ủng hộ một phần / mở rộng** |
+| **Võ Thị Phương Nhung — 2A202603918** | “Trước các buổi deadline thì mình thường nhắc bạn đấy từ vài hôm trước nhưng mà có lần mình bị quên ấy thì bạn đấy cũng quên nốt và cả nhóm bị miss deadline.” | Theo dõi thủ công phụ thuộc vào trí nhớ; khi người nhắc quá tải, cả nhóm có thể trễ deadline. | **Ủng hộ một phần / mở rộng** |
+
+### Insight 1 — Thông tin sau họp chưa được chuyển thành trách nhiệm rõ ràng
+
+Một đầu việc không rõ owner khiến “các thành viên đều nghĩ người khác sẽ làm”; khi người nhắc quên, “cả nhóm bị miss deadline”. Điều này ủng hộ pain về owner/deadline không rõ và hậu quả thực tế sau họp.
+
+### Insight 2 — Workaround hiện tại là thủ công và dễ thất bại
+
+Người dùng lục lại chat, hỏi người tham gia, tự ghi chú, xem recording hoặc nhắc nhau trước deadline. Các workaround đều phụ thuộc vào trí nhớ và nỗ lực cá nhân.
+
+### Insight 3 — Pain không chỉ là tạo biên bản
+
+Các interview mở rộng problem framing: nhóm còn khó ở việc **truy xuất thông tin**, **xác nhận người chịu trách nhiệm** và **theo dõi deadline**. Vì vậy cần tiếp tục điều tra cả capture, retrieval và follow-through.
+
+### Đối chiếu với giả thuyết
+
+- **Hypothesis A — được ủng hộ một phần:** Có bằng chứng về thông tin bị ghi thiếu, khó tìm lại, phụ thuộc vào ghi chép/nhắc việc thủ công và gây công việc chậm hoặc miss deadline.
+- **Hypothesis B — chưa đủ bằng chứng để bác bỏ:** Có tín hiệu thành viên không xác nhận hoặc quên thực hiện, nhưng chưa đủ dữ liệu để biết đây là nguyên nhân chính.
+- **Kết luận nhóm:** **Chưa đủ bằng chứng để nói đã validated.** Ba interview ủng hộ việc tiếp tục điều tra pain sau họp, nhưng cần phân biệt capture, retrieval và follow-through.
+
+### Ẩn số còn lại
+
+1. Nhóm có dùng công cụ quản lý task/lịch chung nào chưa, và công cụ đó thất bại ở bước nào?
+2. Mất bao lâu để tìm lại recording/chat hoặc xác nhận owner và deadline?
+3. Sự cố lặp lại với tần suất nào và hậu quả ra sao?
+4. Ai sở hữu trách nhiệm cuối cùng: người ghi biên bản, người chủ trì hay người được giao việc?
+5. Thành viên có đọc và xác nhận biên bản sau khi gửi không?
+
+## 4. Conversation Guide phiên bản cuối (đã sửa sau phỏng vấn)
 
 > Bản guide này đã được cập nhật sau buổi phỏng vấn với học viên AI20K (12h ngày 01/12/2026). Các câu hỏi mới được đánh dấu **[M]**, phần đã sửa được ghi rõ ở cuối mục.
 
