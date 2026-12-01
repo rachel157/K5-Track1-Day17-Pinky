@@ -3,7 +3,7 @@
 ## 1. Thông tin cá nhân và nhóm
 
 - **Mã học viên:** 2A202603370
-- **Họ tên:** Pham Viet Hung
+- **Họ tên:** Phạm Việt Hưng
 - **Tên nhóm:** Pinky
 - **Thành viên:** Xem `TEAM.md`
 - **Case đã chọn:** Case 6 — Meeting notes: Biên bản và chia việc tự động
@@ -197,7 +197,7 @@ Parked solution từ directive: *AI tạo biên bản và danh sách việc tự
 
 ## 4. Practice Reflection
 
-### Pham Viet Hung — 2A202603370
+### Phạm Việt Hưng — 2A202603370
 
 1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**  
    [Điền sau buổi phỏng vấn.]
