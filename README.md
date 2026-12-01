@@ -199,14 +199,14 @@ Parked solution từ directive: *AI tạo biên bản và danh sách việc tự
 
 ### Phạm Việt Hưng — 2A202603370
 
-1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**  
-   Câu hỏi “Lần gần nhất nhóm bị quên, ghi sai hoặc không rõ ai phụ trách một việc sau cuộc họp là khi nào?” đã giúp interviewee kể một sự cố cụ thể: một đầu việc không ghi rõ người phụ trách, khiến mọi người nghĩ người khác sẽ làm. Nhóm phải lục lại tin nhắn và hỏi những người tham gia để xác nhận.
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**  
+   Mình nhận ra pain không chỉ nằm ở việc ghi biên bản. Khi người phụ trách không được ghi rõ, nhóm phải lục lại tin nhắn và hỏi những người tham gia để xác nhận, khiến công việc bị chậm. Ngoài ra, sau khi có biên bản, các thành viên vẫn cần đọc, xác nhận và thực hiện đúng việc được giao. Vì vậy, giả thuyết A được ủng hộ một phần, nhưng chưa đủ bằng chứng để kết luận vì chưa biết sự cố xảy ra thường xuyên đến mức nào.
 
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**  
-   Mình cần hỏi sâu hơn về thời gian và tần suất của sự cố. Mình đã xác định được workaround và hậu quả, nhưng chưa hỏi cụ thể nhóm mất bao lâu để tổng hợp/xác minh, sự cố xảy ra bao nhiêu lần và interviewee có trực tiếp chịu trách nhiệm ghi biên bản hay theo dõi deadline không.
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**  
+   Câu hỏi “Lần gần nhất nhóm bị quên, ghi sai hoặc không rõ ai phụ trách một việc sau cuộc họp là khi nào?” đã giúp người dùng kể sự cố một đầu việc không ghi rõ người phụ trách. Mình đã bỏ lỡ việc hỏi sâu ngay về thời gian, tần suất và vai trò trực tiếp của người dùng trong việc ghi biên bản hoặc theo dõi deadline. Mình cũng cần tránh xem câu trả lời khái quát là bằng chứng cho đến khi neo lại bằng một sự kiện cụ thể.
 
-3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**  
-   Nhóm bổ sung các câu hỏi về: lần gần nhất phải lục lại chat hoặc hỏi người tham dự để xác nhận người phụ trách và deadline; thời gian tổng hợp và xác minh; cách thành viên đọc và xác nhận biên bản; và người chịu trách nhiệm khi thông tin bị thiếu. Các câu hỏi này được thêm vì interview cho thấy pain không chỉ nằm ở việc ghi biên bản, mà còn ở việc xác nhận trách nhiệm và đảm bảo mọi người thực hiện đúng việc được giao.
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**  
+   Mình sẽ tiếp tục hỏi người trực tiếp ghi biên bản hoặc theo dõi đầu việc sau cuộc họp. Mình sẽ hỏi: “Lần gần nhất nhóm phải lục lại chat hoặc hỏi người tham dự để xác nhận người phụ trách và deadline là khi nào?”, “Bạn mất bao lâu để tổng hợp và xác minh thông tin?” và “Sau khi biên bản được gửi, các thành viên xác nhận việc của mình bằng cách nào?”. Các câu hỏi này giúp đo được hành vi, workaround, effort, hậu quả và phân biệt pain ghi biên bản với pain ở bước xác nhận/thực hiện.
 
 ## 5. AI Support Log
 
