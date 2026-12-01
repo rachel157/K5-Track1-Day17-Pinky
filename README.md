@@ -145,32 +145,100 @@ Parked solution từ directive: *AI tạo biên bản và danh sách việc tự
 - Điều cần kiểm chứng trước: nhóm có thực sự gặp pain ở khâu ghi nhận và theo dõi đầu việc sau cuộc họp, hay vấn đề chính nằm ở việc thành viên không đọc/xác nhận/hoàn thành.
 - Gate check: có đủ chuỗi Solution → Change → Actor → Situation & Job → Pain → Evidence; có hai pain hypothesis cạnh tranh (A/B); đã nêu rõ điều kiện khiến giả thuyết có thể bị bác bỏ.
 
-## 3. Insight Summary — tổng hợp nhóm
+## 3. Conversation Guide (bản đã dùng để phỏng vấn, cập nhật sau phỏng vấn)
+
+### Tiêu chí tuyển người
+
+Chúng tôi cần nói chuyện với người đã **tham gia một cuộc họp online có quyết định hoặc đầu việc được giao** trong vòng **30 ngày** gần đây.
+
+### Recruitment check
+
+> Trong 30 ngày qua, bạn có tham gia cuộc họp online nào có quyết định hoặc đầu việc được giao không?
+
+Câu này chỉ dùng để tuyển đúng người, không tính là evidence chính.
+
+### Lời mở đầu
+
+> Chào bạn, mình đang tìm hiểu cách mọi người xử lý nội dung và công việc sau các cuộc họp online. Mình muốn nghe về một trải nghiệm thực tế gần đây, không có câu trả lời đúng hay sai. Mình chỉ hỏi về những gì bạn đã làm, không giới thiệu hay xin feedback về sản phẩm nào cả.
+
+### Story opener
+
+> Kể mình nghe về lần gần nhất bạn tham gia một cuộc họp online có phát sinh quyết định hoặc đầu việc. Sau đó, nhóm đã làm gì?
+
+### Big 3 — điều cần học
+
+| # | Điều cần học | Evidence cần tìm | Điều khiến nhóm xem lại giả thuyết |
+|---|---|---|---|
+| 1 | Quy trình hiện tại: ai ghi, dùng công cụ gì, mất bao lâu | Hành vi cụ thể, công cụ, thời gian, người phụ trách | Nhóm hiếm khi có đầu việc sau họp, hoặc quy trình đã đủ nhanh/đúng |
+| 2 | Sự cố cụ thể: quên, sai, owner không rõ → workaround → hậu quả | Một sự kiện có trình tự, hành vi xử lý, workaround, hậu quả | Chưa bao giờ có sự cố, hoặc chỉ là bất tiện nhỏ |
+| 3 | (Câu hỏi "đáng sợ") Pain nằm ở ghi biên bản hay ở khâu xác nhận/thực hiện? | Hành vi đọc/xác nhận và follow-through của thành viên | Vấn đề chính là thành viên không đọc/không làm, không phải khâu ghi nhận |
+
+### Big 3 Questions (câu hỏi sẽ dùng)
+
+| Điều cần học | Câu hỏi sẽ dùng |
+|---|---|
+| 1. Quy trình hiện tại | Kể mình nghe lần gần nhất đó. Sau khi cuộc họp kết thúc, nhóm đã ghi lại quyết định và đầu việc như thế nào? |
+| 2. Sự cố cụ thể | Lần gần nhất nhóm bị thiếu, sai hoặc không rõ ai phụ trách một việc sau cuộc họp là khi nào? |
+| 3. Pain chính (đáng sợ) | Trong các bước sau cuộc họp, bước nào khiến bạn tốn công hoặc dễ xảy ra vấn đề nhất? Vì sao? |
+
+### Probe bank (dùng khi cần đào sâu)
+
+- "Lúc đó chuyện gì xảy ra tiếp theo?"
+- "Bạn đã làm gì?"
+- "Vì sao bạn chọn cách đó?"
+- "Phần nào khó nhất?"
+- "Bạn đã thử cách nào khác chưa?"
+- "Việc đó kéo theo hậu quả gì?"
+- "Lần gần nhất trước đó là khi nào?"
+
+### Ba phản xạ khi data bắt đầu lệch
+
+| User đưa ra | Phản xạ | Cách quay lại evidence |
+|---|---|---|
+| Lời khen | Deflect | Cảm ơn ngắn rồi quay lại việc họ đang làm hiện tại |
+| Câu chung chung / lời hứa tương lai | Anchor | "Lần gần nhất chuyện đó xảy ra là khi nào?" |
+| Ý tưởng / feature request | Dig | "Điều đó giúp bạn làm được gì? Hiện tại bạn xử lý ra sao?" |
+
+### Thay đổi sau phỏng vấn (guide đã được cập nhật)
+
+- **Thêm** câu hỏi "Lần gần nhất nhóm phải lục lại chat hoặc hỏi người tham dự để xác nhận người phụ trách và deadline là khi nào?" — vì cả 3 cuộc phỏng vấn đều cho thấy việc xác minh owner là bước tốn công.
+- **Thêm** câu hỏi đo thời gian: "Bạn mất bao lâu để tổng hợp và xác minh thông tin sau cuộc họp?" — vì ban đầu guide không có probe đo effort.
+- **Thêm** câu hỏi về xác nhận: "Sau khi biên bản được gửi, các thành viên xác nhận việc của mình bằng cách nào?" — vì nhiều interviewee cho biết pain nằm ở bước đọc/thực hiện, không chỉ ghi chép.
+- **Thêm** probe theo gợi ý của Hồng: "Khi phát hiện bị miss thông tin, bạn thường hỏi lại đồng đội trước hay tự mở record xem?" và "Bạn mất bao lâu để tìm đoạn thông tin cần trong một bản ghi 1–2 tiếng?"
+
+### Nguyên tắc phỏng vấn
+
+- Hỏi về trải nghiệm đã xảy ra, không hỏi "bạn có muốn dùng AI này không?".
+- Không giới thiệu Case 6 hoặc pitch solution trước khi tìm hiểu xong pain.
+- Hỏi tiếp dựa trên chi tiết người được phỏng vấn vừa kể.
+- Ghi lại hành vi, công cụ, thời điểm, tần suất và hậu quả cụ thể.
+
+## 4. Insight Summary — tổng hợp nhóm
 
 ### Bảng gom insight
 
 | Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn) | Nhóm hiểu điều đó nghĩa là gì | Với giả thuyết nhóm |
 |---|---|---|---|
-| **Phạm Việt Hưng — 2A202603370** | “Có lần một đầu việc không được ghi rõ người phụ trách nên các thành viên đều nghĩ người khác sẽ làm.” Nhóm phải lục lại tin nhắn và hỏi người tham gia để xác nhận. | Việc ghi thiếu owner khiến nhóm mất thêm thời gian xác minh và làm công việc bị chậm. | **Ủng hộ một phần** |
-| **Chu Mai Hồng — 2A202603377** | “Có những cuộc họp dài diễn ra khoảng 1 đến 2 tiếng thì việc xem lại nó rất mất thời gian. Có khi mình không tìm được đúng trọng điểm hoặc là bị tìm bị thiếu.” | Recording dài là workaround tốn thời gian và khó truy xuất. Pain có thể nằm ở khâu tìm lại thông tin, không chỉ tạo biên bản. | **Ủng hộ một phần / mở rộng** |
-| **Võ Thị Phương Nhung — 2A202603918** | “Trước các buổi deadline thì mình thường nhắc bạn đấy từ vài hôm trước nhưng mà có lần mình bị quên ấy thì bạn đấy cũng quên nốt và cả nhóm bị miss deadline.” | Theo dõi thủ công phụ thuộc vào trí nhớ; khi người nhắc quá tải, cả nhóm có thể trễ deadline. | **Ủng hộ một phần / mở rộng** |
+| **Phạm Việt Hưng — 2A202603370** | "Có lần một đầu việc không được ghi rõ người phụ trách nên các thành viên đều nghĩ người khác sẽ làm." Nhóm phải lục lại tin nhắn và hỏi người tham gia để xác nhận. | Ghi thiếu owner khiến nhóm mất thời gian xác minh và công việc bị chậm. | **Ủng hộ một phần** |
+| **Võ Thị Phương Nhung — 2A202603918** | "Trước các buổi deadline thì mình thường nhắc bạn đấy từ vài hôm trước nhưng mà có lần mình bị quên ấy thì bạn đấy cũng quên nốt và cả nhóm bị miss deadline." | Theo dõi thủ công phụ thuộc vào trí nhớ; khi người nhắc quá tải, cả nhóm trễ deadline. | **Ủng hộ một phần / mở rộng** |
+| **Chu Mai Hồng — 2A202603377** | "Có những cuộc họp dài diễn ra khoảng 1 đến 2 tiếng thì việc xem lại nó rất mất thời gian. Có khi mình không tìm được đúng trọng điểm hoặc là bị tìm bị thiếu." | Recording dài là workaround tốn thời gian và khó truy xuất. Pain nằm ở khâu tìm lại, không chỉ tạo biên bản. | **Ủng hộ một phần / mở rộng** |
 
 ### Insight 1 — Thông tin sau họp chưa được chuyển thành trách nhiệm rõ ràng
 
-Một đầu việc không rõ owner khiến “các thành viên đều nghĩ người khác sẽ làm”; khi người nhắc quên, “cả nhóm bị miss deadline”. Điều này ủng hộ pain về owner/deadline không rõ và hậu quả thực tế sau họp.
+Một đầu việc không rõ owner khiến "các thành viên đều nghĩ người khác sẽ làm"; khi người nhắc quên, "cả nhóm bị miss deadline". Điều này ủng hộ pain về owner/deadline không rõ và hậu quả thực tế sau họp.
 
 ### Insight 2 — Workaround hiện tại là thủ công và dễ thất bại
 
-Người dùng lục lại chat, hỏi người tham gia, tự ghi chú, xem recording hoặc nhắc nhau trước deadline. Các workaround đều phụ thuộc vào trí nhớ và nỗ lực cá nhân.
+Người dùng lục lại chat, hỏi người tham gia, tự ghi chú, xem recording hoặc nhắc nhau trước deadline. Các workaround đều phụ thuộc vào trí nhớ và nỗ lực cá nhân, không có cơ chế chung.
 
 ### Insight 3 — Pain không chỉ là tạo biên bản
 
-Các interview mở rộng problem framing: nhóm còn khó ở việc **truy xuất thông tin**, **xác nhận người chịu trách nhiệm** và **theo dõi deadline**. Vì vậy cần tiếp tục điều tra cả capture, retrieval và follow-through.
+Ba cuộc phỏng vấn mở rộng problem framing: ngoài việc ghi, người dùng còn khó ở **truy xuất thông tin** từ bản ghi dài, **xác nhận người chịu trách nhiệm** và **nhắc/đảm bảo thực hiện deadline**. Do đó cần tiếp tục điều tra cả capture, retrieval và follow-through.
 
 ### Đối chiếu với giả thuyết
 
-- **Hypothesis A — được ủng hộ một phần:** Có bằng chứng về thông tin bị ghi thiếu, khó tìm lại, phụ thuộc vào ghi chép/nhắc việc thủ công và gây công việc chậm hoặc miss deadline.
-- **Hypothesis B — chưa đủ bằng chứng để bác bỏ:** Có tín hiệu thành viên không xác nhận hoặc quên thực hiện, nhưng chưa đủ dữ liệu để biết đây là nguyên nhân chính.
+- **Hypothesis A — được ủng hộ một phần:** Có bằng chứng về thông tin bị ghi thiếu, khó tìm lại, phụ thuộc vào ghi chép/nhắc việc thủ công, gây công việc chậm hoặc miss deadline.
+- **Hypothesis B — chưa đủ bằng chứng để bác bỏ:** Có tín hiệu thành viên không xác nhận hoặc quên thực hiện, nhưng chưa đủ dữ liệu để kết luận đây là nguyên nhân chính.
 - **Kết luận nhóm:** **Chưa đủ bằng chứng để nói đã validated.** Ba interview ủng hộ việc tiếp tục điều tra pain sau họp, nhưng cần phân biệt capture, retrieval và follow-through.
 
 ### Ẩn số còn lại
@@ -181,72 +249,46 @@ Các interview mở rộng problem framing: nhóm còn khó ở việc **truy xu
 4. Ai sở hữu trách nhiệm cuối cùng: người ghi biên bản, người chủ trì hay người được giao việc?
 5. Thành viên có đọc và xác nhận biên bản sau khi gửi không?
 
-## 4. Conversation Guide phiên bản cuối (đã sửa sau phỏng vấn)
-
-> Bản guide này đã được cập nhật sau buổi phỏng vấn với học viên AI20K (12h ngày 01/12/2026). Các câu hỏi mới được đánh dấu **[M]**, phần đã sửa được ghi rõ ở cuối mục.
-
-### Big 3 — điều cần học
-
-1. Trong một cuộc họp gần đây, nhóm đã ghi lại quyết định và đầu việc như thế nào? Điều gì xảy ra sau đó?
-2. Lần gần nhất nhóm bị thiếu, sai hoặc quên một đầu việc sau cuộc họp là khi nào? Hãy kể lại từ đầu đến cuối.
-3. Hiện nay ai chịu trách nhiệm ghi biên bản, giao việc và nhắc deadline? Quy trình đó tốn thời gian hoặc gây khó khăn ở đâu?
-4. **[M]** Sau khi biên bản được gửi, các thành viên xác nhận việc của mình bằng cách nào?
-
-### Câu hỏi mở đầu
-
-- Bạn thường tham gia những cuộc họp online nào và vai trò của bạn trong đó là gì?
-- Hãy kể về cuộc họp online gần nhất có phát sinh quyết định hoặc đầu việc.
-
-### Đào sâu hành vi và sự kiện cụ thể
-
-- Sau khi cuộc họp kết thúc, việc đầu tiên bạn hoặc nhóm làm là gì?
-- Ai ghi lại nội dung? Họ ghi bằng công cụ nào?
-- Bạn có thể mở lại biên bản, tin nhắn hoặc tài liệu của cuộc họp đó không?
-- Có quyết định nào bị hiểu khác nhau sau cuộc họp không? Chuyện gì đã xảy ra?
-- Có ai từng quên việc hoặc deadline được giao không? Nhóm phát hiện ra bằng cách nào?
-- Lần gần nhất bạn phải nghe lại recording hoặc lục lại chat để xác nhận một việc là khi nào?
-- Việc đó mất bao lâu và ảnh hưởng gì đến nhóm?
-- Bạn đã thử cách nào để tránh tình trạng này? Cách đó có điểm gì chưa ổn?
-- **[M]** Lần gần nhất nhóm phải lục lại chat hoặc hỏi người tham dự để xác nhận người phụ trách và deadline là khi nào?
-- **[M]** Bạn mất bao lâu để tổng hợp và xác minh thông tin sau cuộc họp?
-- **[M]** Khi biên bản ghi chưa đầy đủ, ai là người phát hiện và chịu trách nhiệm bổ sung?
-
-### Câu hỏi kết thúc
-
-- Nếu được cải thiện một bước trong quy trình sau cuộc họp, bạn muốn cải thiện bước nào nhất? Vì sao?
-- **[M]** Nếu biên bản đã được gửi nhưng thành viên không đọc hoặc không xác nhận, nhóm xử lý thế nào?
-- Có điều gì về cách nhóm ghi biên bản hoặc theo dõi việc mà tôi chưa hỏi không?
-
-### Thay đổi sau phỏng vấn
-
-- Thêm câu hỏi về việc lục lại chat/hỏi người tham dự vì interviewee đã kể đây là workaround thực tế.
-- Thêm câu hỏi đo thời gian tổng hợp và xác minh vì interview chưa làm rõ effort cụ thể.
-- Thêm câu hỏi về việc đọc và xác nhận biên bản vì interviewee cho biết pain có thể nằm cả ở bước thực hiện, không chỉ ở bước ghi chép.
-- Thêm câu hỏi về người phát hiện và bổ sung thông tin thiếu để phân biệt pain ghi biên bản với pain sở hữu trách nhiệm.
-
-### Nguyên tắc phỏng vấn
-
-- Hỏi về trải nghiệm đã xảy ra, không hỏi “bạn có muốn dùng AI này không?”.
-- Không giới thiệu Case 6 hoặc pitch solution trước khi hoàn tất phần tìm hiểu pain.
-- Hỏi tiếp dựa trên chi tiết người được phỏng vấn vừa kể.
-- Ghi lại hành vi, công cụ, thời điểm, tần suất và hậu quả cụ thể.
-
-## 4. Practice Reflection
+## 5. Practice Reflection
 
 ### Phạm Việt Hưng — 2A202603370
 
 1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**  
-   Mình nhận ra pain không chỉ nằm ở việc ghi biên bản. Khi người phụ trách không được ghi rõ, nhóm phải lục lại tin nhắn và hỏi những người tham gia để xác nhận, khiến công việc bị chậm. Ngoài ra, sau khi có biên bản, các thành viên vẫn cần đọc, xác nhận và thực hiện đúng việc được giao. Vì vậy, giả thuyết A được ủng hộ một phần, nhưng chưa đủ bằng chứng để kết luận vì chưa biết sự cố xảy ra thường xuyên đến mức nào.
+   Mình nhận ra pain không chỉ nằm ở việc ghi biên bản. Khi người phụ trách không được ghi rõ, nhóm phải lục lại tin nhắn và hỏi người tham gia để xác nhận, khiến công việc bị chậm. Ngoài ra, sau khi có biên bản, các thành viên vẫn cần đọc, xác nhận và thực hiện đúng việc được giao. Vì vậy, giả thuyết A được ủng hộ một phần, nhưng chưa đủ bằng chứng để kết luận vì chưa biết sự cố xảy ra thường xuyên đến mức nào.
 
 2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**  
-   Câu hỏi “Lần gần nhất nhóm bị quên, ghi sai hoặc không rõ ai phụ trách một việc sau cuộc họp là khi nào?” đã giúp người dùng kể sự cố một đầu việc không ghi rõ người phụ trách. Mình đã bỏ lỡ việc hỏi sâu ngay về thời gian, tần suất và vai trò trực tiếp của người dùng trong việc ghi biên bản hoặc theo dõi deadline. Mình cũng cần tránh xem câu trả lời khái quát là bằng chứng cho đến khi neo lại bằng một sự kiện cụ thể.
+   Câu hỏi "Lần gần nhất nhóm bị quên, ghi sai hoặc không rõ ai phụ trách một việc sau cuộc họp là khi nào?" đã giúp người dùng kể sự cố một đầu việc không ghi rõ người phụ trách. Mình đã bỏ lỡ việc hỏi sâu ngay về thời gian, tần suất và vai trò trực tiếp của người dùng trong việc ghi biên bản hoặc theo dõi deadline. Mình cũng cần tránh xem câu trả lời khái quát là bằng chứng cho đến khi neo lại bằng một sự kiện cụ thể.
 
 3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**  
-   Mình sẽ tiếp tục hỏi người trực tiếp ghi biên bản hoặc theo dõi đầu việc sau cuộc họp. Mình sẽ hỏi: “Lần gần nhất nhóm phải lục lại chat hoặc hỏi người tham dự để xác nhận người phụ trách và deadline là khi nào?”, “Bạn mất bao lâu để tổng hợp và xác minh thông tin?” và “Sau khi biên bản được gửi, các thành viên xác nhận việc của mình bằng cách nào?”. Các câu hỏi này giúp đo được hành vi, workaround, effort, hậu quả và phân biệt pain ghi biên bản với pain ở bước xác nhận/thực hiện.
+   Mình sẽ tiếp tục hỏi người trực tiếp ghi biên bản hoặc theo dõi đầu việc sau cuộc họp. Mình sẽ hỏi: "Lần gần nhất nhóm phải lục lại chat hoặc hỏi người tham dự để xác nhận người phụ trách và deadline là khi nào?", "Bạn mất bao lâu để tổng hợp và xác minh thông tin?" và "Sau khi biên bản được gửi, các thành viên xác nhận việc của mình bằng cách nào?". Các câu hỏi này giúp đo được hành vi, workaround, effort, hậu quả và phân biệt pain ghi biên bản với pain ở bước xác nhận/thực hiện.
 
-## 5. AI Support Log
+### Võ Thị Phương Nhung — 2A202603918
 
-- **AI đã giúp:** Chuyển mô tả Case 6 thành Problem Hypothesis Brief, đề xuất câu hỏi phỏng vấn tập trung vào hành vi quá khứ và tạo cấu trúc README.
-- **Điểm AI có thể sai/hời hợt:** Các pain ban đầu là giả thuyết, chưa phải bằng chứng; AI có thể suy diễn rằng nhóm gặp vấn đề chỉ vì solution nghe hợp lý.
-- **Tôi đã tự sửa:** Giữ phần Evidence ở trạng thái cần kiểm chứng, loại bỏ câu hỏi dẫn dắt solution và bổ sung câu hỏi yêu cầu kể lại cuộc họp cụ thể.
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**  
+   Mình nhận ra vấn đề không chỉ là thiếu biên bản, mà là việc theo dõi deadline phụ thuộc hoàn toàn vào trí nhớ của một người. Khi người đó quá tải (vừa học, vừa làm lab, vừa làm build phase) thì cả nhóm bị trễ. Điều này cho thấy giả thuyết A (ghi chép thủ công) đúng, nhưng cũng mở ra giả thuyết B (thiếu cơ chế xác nhận và nhắc việc chung) — cần kiểm tra thêm.
+
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**  
+   Câu hỏi "Lần gần nhất nhóm bị trễ deadline là khi nào?" đã giúp user kể cụ thể trường hợp nhóm trưởng nộp muộn MVP và mình bị trừ 100 XP. Mình bỏ lỡ việc hỏi: nhóm đã từng thử dùng công cụ nào để quản lý deadline chưa, và tần suất trễ deadline thực sự là bao nhiêu. Mình cũng cần hỏi rõ ai là người chịu trách nhiệm chính để tránh gộp chung.
+
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**  
+   Mình sẽ hỏi người trực tiếp được giao việc (người chịu deadline) thay vì chỉ hỏi người theo dõi. Mình sẽ hỏi: "Nhóm bạn hiện dùng công cụ nào để quản lý và theo dõi deadline?", "Khi deadline bị bỏ lỡ, quy trình xử lý và phân định trách nhiệm diễn ra thế nào?" và "Lịch trình bận rộn ảnh hưởng ra sao đến việc tự quản lý công việc của bạn?".
+
+### Chu Mai Hồng — 2A202603377
+
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**  
+   Mình nhận ra pain không dừng ở việc ghi biên bản mà còn ở khâu **truy xuất thông tin**: user phải mở lại bản ghi 1–2 tiếng để tìm đoạn quan trọng và thường tìm thiếu. Điều này mở rộng giả thuyết ban đầu — một hướng giải pháp chỉ tạo biên bản có thể chưa đủ, cần giải quyết cả việc tìm lại nội dung.
+
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**  
+   Câu hỏi "Lần gần nhất bạn phải xem lại record là khi nào?" đã giúp user mô tả chi tiết việc vừa họp vừa note rồi phải tua lại. Mình bỏ lỡ việc hỏi cụ thể: user dùng công cụ gì để note, và mất bao lâu để định vị được đoạn cần tìm trong bản ghi dài. Mình cũng chưa hỏi rõ nhóm có thư ký chung hay không.
+
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**  
+   Mình sẽ hỏi sâu về thời gian và công cụ: "Trung bình bạn mất bao lâu để tìm thấy đoạn thông tin cần trong một bản ghi 1–2 tiếng?" và "Khi bị miss thông tin, bạn thường hỏi lại đồng đội trước hay tự mở record?". Mình cũng sẽ hỏi ai là người phụ trách biên bản chung và nhóm đang dùng nền tảng họp nào, để phân biệt pain cá nhân với pain phối hợp.
+
+## 6. AI Support Log
+
+- **AI đã giúp (toàn nhóm):** Chuyển mô tả Case 6 thành Problem Hypothesis Brief, xây Evidence Map, đề xuất câu hỏi phỏng vấn theo hành vi quá khứ, và tổng hợp Insight Summary có câu trích dẫn nguyên văn từ ba cuộc phỏng vấn.
+- **Điểm AI có thể sai/hời hợt:** Các pain ban đầu là giả thuyết, chưa phải bằng chứng; AI có thể suy diễn rằng nhóm gặp vấn đề chỉ vì solution nghe hợp lý, và có thể gộp chung nhiều loại pain (ghi biên bản, truy xuất, theo dõi deadline) thành một vấn đề duy nhất.
+- **Nhóm đã tự sửa:** Giữ Evidence ở trạng thái cần kiểm chứng, tách Insight Summary thành ba chiều capture/retrieval/follow-through, không kết luận "validated" sau ba cuộc phỏng vấn, và bổ sung probe đo effort, tần suất, công cụ để tránh dẫn dắt.
+- **Phạm Việt Hưng:** dùng AI hỗ trợ dựng brief và guide; tự kiểm tra lại phần "đáng sợ" (pain ở bước xác nhận) để giữ giả thuyết có thể bị bác bỏ.
+- **Võ Thị Phương Nhung và Chu Mai Hồng:** dùng AI hỗ trợ chỉnh sửa notes sau khi phỏng vấn; tự đối chiếu lại trích dẫn nguyên văn với bản ghi trước khi tổng hợp.
 
