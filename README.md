@@ -145,13 +145,16 @@ Parked solution từ directive: *AI tạo biên bản và danh sách việc tự
 - Điều cần kiểm chứng trước: nhóm có thực sự gặp pain ở khâu ghi nhận và theo dõi đầu việc sau cuộc họp, hay vấn đề chính nằm ở việc thành viên không đọc/xác nhận/hoàn thành.
 - Gate check: có đủ chuỗi Solution → Change → Actor → Situation & Job → Pain → Evidence; có hai pain hypothesis cạnh tranh (A/B); đã nêu rõ điều kiện khiến giả thuyết có thể bị bác bỏ.
 
-## 3. Conversation Guide phiên bản cuối
+## 3. Conversation Guide phiên bản cuối (đã sửa sau phỏng vấn)
+
+> Bản guide này đã được cập nhật sau buổi phỏng vấn với học viên AI20K (12h ngày 01/12/2026). Các câu hỏi mới được đánh dấu **[M]**, phần đã sửa được ghi rõ ở cuối mục.
 
 ### Big 3 — điều cần học
 
 1. Trong một cuộc họp gần đây, nhóm đã ghi lại quyết định và đầu việc như thế nào? Điều gì xảy ra sau đó?
 2. Lần gần nhất nhóm bị thiếu, sai hoặc quên một đầu việc sau cuộc họp là khi nào? Hãy kể lại từ đầu đến cuối.
 3. Hiện nay ai chịu trách nhiệm ghi biên bản, giao việc và nhắc deadline? Quy trình đó tốn thời gian hoặc gây khó khăn ở đâu?
+4. **[M]** Sau khi biên bản được gửi, các thành viên xác nhận việc của mình bằng cách nào?
 
 ### Câu hỏi mở đầu
 
@@ -168,11 +171,22 @@ Parked solution từ directive: *AI tạo biên bản và danh sách việc tự
 - Lần gần nhất bạn phải nghe lại recording hoặc lục lại chat để xác nhận một việc là khi nào?
 - Việc đó mất bao lâu và ảnh hưởng gì đến nhóm?
 - Bạn đã thử cách nào để tránh tình trạng này? Cách đó có điểm gì chưa ổn?
+- **[M]** Lần gần nhất nhóm phải lục lại chat hoặc hỏi người tham dự để xác nhận người phụ trách và deadline là khi nào?
+- **[M]** Bạn mất bao lâu để tổng hợp và xác minh thông tin sau cuộc họp?
+- **[M]** Khi biên bản ghi chưa đầy đủ, ai là người phát hiện và chịu trách nhiệm bổ sung?
 
 ### Câu hỏi kết thúc
 
 - Nếu được cải thiện một bước trong quy trình sau cuộc họp, bạn muốn cải thiện bước nào nhất? Vì sao?
+- **[M]** Nếu biên bản đã được gửi nhưng thành viên không đọc hoặc không xác nhận, nhóm xử lý thế nào?
 - Có điều gì về cách nhóm ghi biên bản hoặc theo dõi việc mà tôi chưa hỏi không?
+
+### Thay đổi sau phỏng vấn
+
+- Thêm câu hỏi về việc lục lại chat/hỏi người tham dự vì interviewee đã kể đây là workaround thực tế.
+- Thêm câu hỏi đo thời gian tổng hợp và xác minh vì interview chưa làm rõ effort cụ thể.
+- Thêm câu hỏi về việc đọc và xác nhận biên bản vì interviewee cho biết pain có thể nằm cả ở bước thực hiện, không chỉ ở bước ghi chép.
+- Thêm câu hỏi về người phát hiện và bổ sung thông tin thiếu để phân biệt pain ghi biên bản với pain sở hữu trách nhiệm.
 
 ### Nguyên tắc phỏng vấn
 
