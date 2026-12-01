@@ -1,5 +1,6 @@
 ﻿# Interview recording link
 
-- **Link:** [Dán link Drive/nền tảng gọi trực tuyến tại đây]
-- **Quyền truy cập:** Chỉ người có link được cấp quyền / giảng viên / TA; không để công khai.
-- **Consent:** Chỉ chia sẻ link sau khi người được phỏng vấn đã đồng ý cho ghi âm hoặc ghi hình.
+- **Người được phỏng vấn:** Bui Quang Hieu
+- **Link:** https://drive.google.com/file/d/1W2y030T6CN9RFmRaS56LH2-G_6HiRDvQ/view?usp=sharing
+- **Quyền truy cập:** [Xác nhận Drive đang ở chế độ "Anyone with the link can view" — giảng viên/TA mở được, không đặt công khai (publicly searchable)]
+- **Consent:** [Xác nhận người được phỏng vấn đã đồng ý cho ghi âm trước khi chia sẻ link]
