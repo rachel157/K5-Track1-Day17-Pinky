@@ -4,7 +4,8 @@
 
 - **Mã học viên:** 2A202603370
 - **Họ tên:** Pham Viet Hung
-- **Tên nhóm:** Pinky`r`n- **Thành viên:** Xem `TEAM.md`
+- **Tên nhóm:** Pinky
+- **Thành viên:** Xem `TEAM.md`
 - **Case đã chọn:** Case 6 — Meeting notes: Biên bản và chia việc tự động
 
 ## 2. Problem Hypothesis Brief — kết quả Chặng 1
@@ -180,7 +181,9 @@ Parked solution từ directive: *AI tạo biên bản và danh sách việc tự
 - Hỏi tiếp dựa trên chi tiết người được phỏng vấn vừa kể.
 - Ghi lại hành vi, công cụ, thời điểm, tần suất và hậu quả cụ thể.
 
-## 4. Practice Reflection`r`n`r### Pham Viet Hung — 2A202603370
+## 4. Practice Reflection
+
+### Pham Viet Hung — 2A202603370
 
 1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**  
    [Điền sau buổi phỏng vấn.]
